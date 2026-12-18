@@ -1,0 +1,4 @@
+subset,lines,baseline_CER,baseline_WER,finetuned_CER,finetuned_WER
+all,423,0.1527,0.5112,0.0352,0.0545
+paragraph,335,0.1115,0.3954,0.0368,0.0599
+math,88,0.4778,1.25,0.0227,0.0196

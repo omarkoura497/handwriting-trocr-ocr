@@ -1,0 +1,18 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large model weights (>100 MB GitHub limit) — keep in Google Drive / Hugging Face
+best_model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
