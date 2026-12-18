@@ -1,5 +1,6 @@
 # English Handwriting OCR (TrOCR Fine-Tuning + Web UI)
 
+[![Launch OCR UI in Colab](https://img.shields.io/badge/Launch%20OCR%20UI-Google%20Colab-orange?logo=googlecolab)](https://colab.research.google.com/github/omarkoura497/handwriting-trocr-ocr/blob/main/Launch_OCR_UI.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/omarkoura497/handwriting-trocr-ocr/blob/main/Handwriting_TrOCR_Colab.ipynb)
 
 End-to-end handwritten text recognition (HTR) pipeline fine-tuning **`microsoft/trocr-base-handwritten`** on student handwritten **Neural Networks paragraphs** and **math equations**, complete with an interactive **Gradio Web UI** to upload photos and test the model.
